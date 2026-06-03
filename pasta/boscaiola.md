@@ -4,7 +4,7 @@
 ## Ingredients
 
 - rigatoni
-- pancetta
+- guanciale
 - peas
 - mushrooms
 - onions
